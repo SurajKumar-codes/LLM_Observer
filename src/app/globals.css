@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-dark-bg text-gray-100;
+  }
+}
+
+@layer utilities {
+  .card {
+    @apply bg-dark-card border border-dark-border rounded-lg p-6 transition-all duration-200 hover:border-primary/50;
+  }
+  
+  .metric-value {
+    @apply text-3xl font-bold tracking-tight;
+  }
+  
+  .metric-label {
+    @apply text-sm text-gray-400 font-medium;
+  }
+  
+  .status-dot {
+    @apply w-2 h-2 rounded-full animate-pulse-slow;
+  }
+}
